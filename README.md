@@ -68,6 +68,7 @@ Also, Debian images does not includes Python.
 - `rockylinux9`
 - `rockylinux10`
 - `trixie`
+- `resolute`
 
 
 ## retry
