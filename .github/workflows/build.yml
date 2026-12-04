@@ -34,6 +34,7 @@ jobs:
           - rockylinux9
           - rockylinux10
           - trixie
+          - resolute
         include:
           # Rocky 9 is the only image also built for PPC.
           - tag: rockylinux9
