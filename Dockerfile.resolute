@@ -41,7 +41,6 @@ RUN set -ex; \
     ; \
     apt-get clean; \
     rm -rf \
-        /usr/share/postgresql/*/man \
         /var/lib/apt/lists/* \
         /var/log/apt \
         /var/log/dpkg.log \
