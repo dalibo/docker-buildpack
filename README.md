@@ -10,13 +10,17 @@ of PostgreSQL and PostgreSQL tool projects.
   - [ghcr.io/dalibo/buildpack-python]: for python-based project
     - [ghcr.io/dalibo/buildpack-postgres]: includes three major versions of PostgreSQL server
       - [ghcr.io/dalibo/buildpack-postgres-dev]: for extension development
-
+  - [ghcr.io/dalibo/buildpack-rust]: for rust-based project
+    - [ghcr.io/dalibo/buildpack-rust-postgres]: includes all the major versions of PostgreSQL server
+      
 [ghcr.io/dalibo/buildpack]: https://github.com/dalibo/docker-buildpack
 [ghcr.io/dalibo/buildpack-mig]: https://github.com/dalibo/docker-buildpack-mig
 [ghcr.io/dalibo/buildpack-pkg]: https://github.com/dalibo/docker-buildpack-pkg
 [ghcr.io/dalibo/buildpack-python]: https://github.com/dalibo/docker-buildpack-python
 [ghcr.io/dalibo/buildpack-postgres]: https://github.com/dalibo/docker-buildpack-postgres
 [ghcr.io/dalibo/buildpack-postgres-dev]: https://github.com/dalibo/docker-buildpack-postgres-dev
+[ghcr.io/dalibo/buildpack-rust]: https://github.com/dalibo/docker-buildpack-rust
+[ghcr.io/dalibo/buildpack-rust-postgres]: https://github.com/dalibo/docker-buildpack-rust-postgres
 
 You are strongly encouraged to pin SHA256 when using an image!
 
