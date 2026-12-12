@@ -37,7 +37,10 @@ jobs:
         include:
           # Rocky 9 is the only image also built for PPC.
           - tag: rockylinux9
-            platforms: linux/amd64,linux/ppc64le
+            platforms: linux/amd64
+            # Disable PPC until issue #18 is fixed
+            # https://github.com/dalibo/docker-buildpack/issues/18
+            #platforms: linux/amd64,linux/ppc64le
     env:
       # Push only from the default branch or on manual runs.
       PUSH: ${{ github.event_name == 'workflow_dispatch' || github.ref_name == github.event.repository.default_branch }}
